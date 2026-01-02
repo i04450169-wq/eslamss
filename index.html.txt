@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Anime World</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#anime-list">Anime List</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <h2>Explore the World of Anime</h2>
+            <p>Find your favorite anime series, movies, and more!</p>
+        </section>
+        <section id="anime-list">
+            <h2>Popular Anime</h2>
+            <div class="anime-grid">
+                <div class="anime-item">
+                    <img src="https://via.placeholder.com/200x300?text=Naruto" alt="Naruto">
+                    <h3>Naruto</h3>
+                    <p>A young ninja dreams of becoming the strongest.</p>
+                </div>
+                <div class="anime-item">
+                    <img src="https://via.placeholder.com/200x300?text=One+Piece" alt="One Piece">
+                    <h3>One Piece</h3>
+                    <p>Pirates searching for the ultimate treasure.</p>
+                </div>
+                <div class="anime-item">
+                    <img src="https://via.placeholder.com/200x300?text=Attack+on+Titan" alt="Attack on Titan">
+                    <h3>Attack on Titan</h3>
+                    <p>Humanity fights against giant creatures.</p>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>This website is dedicated to anime lovers.</p>
+        </section>
+    <n>
+    <footer>
+        <p>&copy; 2026 Anime World</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>/mai
